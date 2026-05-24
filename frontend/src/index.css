@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { font-family: 'Inter', sans-serif; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1a1f2e; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+
+.gradient-azure { background: linear-gradient(135deg, #0078d4 0%, #004578 100%); }
+.gradient-aws   { background: linear-gradient(135deg, #ff9900 0%, #c47d00 100%); }
+.gradient-oci   { background: linear-gradient(135deg, #c74634 0%, #8b1a1a 100%); }
+
+.flow-arrow::after {
+  content: '';
+  display: block;
+  width: 2px;
+  height: 32px;
+  background: #374151;
+  margin: 0 auto;
+}
